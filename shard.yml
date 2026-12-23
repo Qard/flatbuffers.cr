@@ -1,0 +1,11 @@
+name: flatbuffers
+version: 0.1.0
+
+authors:
+  - Stephen Belanger
+
+description: |
+  Zero-dependency FlatBuffers binary builder and zero-copy table reader for Crystal.
+
+crystal: '>= 1.22.0'
+license: MIT
